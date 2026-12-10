@@ -1,16 +1,22 @@
-## Hi there 👋
+# Bruno Bontempo
 
-<!--
-**araujobontempo-ops/araujobontempo-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Engenharia de Software (Anhanguera) em transição da logística para o desenvolvimento de software. Construo projetos próprios com foco em backend, automação e IA aplicada, e busco oportunidade remota como desenvolvedor júnior ou estagiário.
 
-Here are some ideas to get you started:
+## Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Python** · FastAPI · APIs REST · SQLite
+- **Flutter / Dart**
+- HTML · CSS · JavaScript
+- Fundamentos de cibersegurança (Hackers do Bem, em andamento)
+
+## Projetos
+
+- **[Life Leveling](https://github.com/araujobontempo-ops/life-leveling-showcase)** — app Flutter/Dart que transforma a rotina em RPG: quests, XP, gold, loja, skills e inventário, com persistência local.
+- **[Farol Cidadão](https://github.com/araujobontempo-ops/farol-cidadao-showcase)** — projeto acadêmico de cidadania e transparência municipal, média final 8.52.
+- **ZDAK.AI** — assistente pessoal com Python/FastAPI, modelo local via Ollama e SQLite (em desenvolvimento).
+
+## Contato
+
+- LinkedIn: [linkedin.com/in/araujobontempo](https://www.linkedin.com/in/araujobontempo)
+- Instagram: [@bontempo.dev](https://www.instagram.com/bontempo.dev)
+- Indaiatuba, SP · trabalho remoto
